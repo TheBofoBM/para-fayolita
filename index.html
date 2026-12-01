@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faedf2">
+  <meta name="description" content="Unas palabras y una pequeña sorpresa, con cariño para Fayolita.">
+  <title>Una flor para Fayolita</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ctext y='32' font-size='32'%3E🌸%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="page-header"><span class="tiny-flower" aria-hidden="true">✳</span> UN PEQUEÑO DETALLE</header>
+  <main>
+    <article class="letter" aria-labelledby="letter-title">
+      <div class="corner corner-top" aria-hidden="true"></div>
+      <div class="corner corner-bottom" aria-hidden="true"></div>
+      <p class="eyebrow">QUÉ BONITO COINCIDIR</p>
+      <h1 id="letter-title">Para ti, <em>Fayolita.</em></h1>
+      <div class="flourish" aria-hidden="true"><span></span>✧<span></span></div>
+      <div class="poem" aria-label="Poema: Qué bonito coincidir">
+        <p>Qué bonito coincidir<br>sin tenerlo planeado,<br>y descubrir que una charla<br>puede alegrarme tanto.</p>
+        <p>Apenas voy conociéndote,<br>sin prisa por lo que vendrá;<br>hoy te regalo estas palabras<br>y una flor que se abrirá.</p>
+      </div>
+      <p class="invitation">Hay un detallito más para ti…</p>
+      <button class="surprise-button" id="open-surprise" type="button" aria-expanded="false" aria-controls="surprise">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 9H4v12h16V9ZM3 5h18v4H3zM12 5v16M12 5C8 5 5 4 6 2s5 0 6 3Zm0 0c4 0 7-1 6-3s-5 0-6 3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        <span id="button-label">Abrir sorpresa</span>
+      </button>
+      <noscript><p class="no-script">Activa JavaScript para abrir la sorpresa y ver florecer el lirio.</p></noscript>
+      <section id="surprise" class="surprise" hidden aria-labelledby="flower-title">
+        <div class="section-divider" aria-hidden="true"><span></span>♡<span></span></div>
+        <p class="eyebrow" id="flower-title">UNA FLOR, SOLO PARA TI</p>
+        <div class="flower-stage" id="flower-stage">
+          <div class="flower-glow" aria-hidden="true"></div>
+          <svg class="lily" viewBox="0 0 480 510" role="img" aria-labelledby="lily-title lily-description">
+            <title id="lily-title">Un lirio rosa que florece para ti</title>
+            <desc id="lily-description">El tallo verde se dibuja, aparecen dos hojas y se abren seis pétalos rosados con un centro dorado.</desc>
+            <defs>
+              <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#3b6b52"/><stop offset="1" stop-color="#9cbb89"/></linearGradient>
+              <linearGradient id="petal-back" x1="0" y1="1" x2=".5" y2="0"><stop stop-color="#b94273"/><stop offset=".45" stop-color="#ed9dbb"/><stop offset="1" stop-color="#ffe4ee"/></linearGradient>
+              <radialGradient id="petal-front" cx=".5" cy=".42" r=".72"><stop stop-color="#ae3e6c"/><stop offset=".3" stop-color="#e989ad"/><stop offset=".75" stop-color="#ffc8dc"/><stop offset="1" stop-color="#fff0f5"/></radialGradient>
+              <linearGradient id="petal-down" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#bc4678"/><stop offset=".55" stop-color="#f3a5c3"/><stop offset="1" stop-color="#ffe3ee"/></linearGradient>
+            </defs>
+            <ellipse class="ground" cx="245" cy="479" rx="75" ry="9" fill="#667c59" opacity=".10"/>
+            <path class="stem draw" pathLength="1" d="M247 476C260 389 225 315 241 205" fill="none" stroke="#527b5b" stroke-width="6" stroke-linecap="round"/>
+            <g class="leaves">
+              <path class="leaf leaf-left" d="M248 411C176 411 155 370 144 337C195 343 236 357 248 411Z" fill="url(#leaf)"/>
+              <path class="leaf leaf-right" d="M245 369C302 352 328 323 337 285C290 298 251 315 245 369Z" fill="url(#leaf)"/>
+              <path class="vein draw" pathLength="1" d="M247 411Q193 377 151 345M246 368Q288 327 330 293" fill="none" stroke="#426f51" stroke-width="1.5"/>
+            </g>
+            <g class="bloom">
+              <g class="petal" style="--delay: .9s">
+                <path d="M239 218C178 169 208 93 242 30C246 70 300 159 239 218Z" fill="url(#petal-back)" stroke="#d983a6" stroke-width="1.3"/>
+                <path d="M240 207Q235 116 242 48" class="petal-vein"/>
+              </g>
+              <g class="petal" style="--delay: 1.12s">
+                <path d="M242 217C243 145 303 77 374 69C347 109 349 186 242 217Z" fill="url(#petal-back)" stroke="#d983a6" stroke-width="1.3"/>
+                <path d="M249 209Q309 128 363 80" class="petal-vein"/>
+              </g>
+              <g class="petal" style="--delay: 1.28s">
+                <path d="M240 218C164 207 130 145 100 77C175 97 220 117 240 218Z" fill="url(#petal-back)" stroke="#d983a6" stroke-width="1.3"/>
+                <path d="M234 208Q174 131 111 88" class="petal-vein"/>
+              </g>
+              <g class="petal" style="--delay: 1.48s">
+                <path d="M243 216C169 167 105 183 47 229C103 220 148 289 243 216Z" fill="url(#petal-front)" stroke="#d983a6" stroke-width="1.3"/>
+                <path d="M231 217Q142 205 63 227" class="petal-vein"/>
+                <path d="M198 222Q134 231 92 232" class="petal-vein fine"/>
+              </g>
+              <g class="petal" style="--delay: 1.66s">
+                <path d="M240 216C298 151 382 183 433 225C373 215 327 292 240 216Z" fill="url(#petal-front)" stroke="#d983a6" stroke-width="1.3"/>
+                <path d="M251 215Q334 201 418 224" class="petal-vein"/>
+                <path d="M280 225Q340 234 391 230" class="petal-vein fine"/>
+              </g>
+              <g class="petal" style="--delay: 1.85s">
+                <path d="M241 208C173 244 191 303 237 347C252 304 307 256 241 208Z" fill="url(#petal-down)" stroke="#d983a6" stroke-width="1.3"/>
+                <path d="M241 218Q224 275 237 333" class="petal-vein"/>
+                <path d="M231 240Q213 281 233 317M250 238Q259 274 240 310" class="petal-vein fine"/>
+              </g>
+              <g class="details" fill="#a13b67" opacity=".7">
+                <ellipse cx="218" cy="193" rx="1.6" ry="3" transform="rotate(-28 218 193)"/><ellipse cx="212" cy="180" rx="1.4" ry="2.6"/><ellipse cx="228" cy="175" rx="1.6" ry="2.8"/>
+                <ellipse cx="263" cy="188" rx="1.5" ry="2.9" transform="rotate(30 263 188)"/><ellipse cx="278" cy="178" rx="1.4" ry="2.7" transform="rotate(35 278 178)"/>
+                <ellipse cx="204" cy="211" rx="2.6" ry="1.5"/><ellipse cx="190" cy="219" rx="2.3" ry="1.4"/><ellipse cx="177" cy="209" rx="2" ry="1.2"/>
+                <ellipse cx="280" cy="215" rx="2.6" ry="1.5"/><ellipse cx="297" cy="222" rx="2.3" ry="1.4"/><ellipse cx="310" cy="208" rx="2.2" ry="1.3"/>
+                <ellipse cx="230" cy="251" rx="1.5" ry="2.6"/><ellipse cx="244" cy="261" rx="1.5" ry="2.6"/><ellipse cx="232" cy="275" rx="1.3" ry="2.3"/>
+              </g>
+              <g class="stamens">
+                <g fill="none" stroke="#eee0a0" stroke-width="2.3" stroke-linecap="round"><path d="M241 219Q217 195 204 161M242 217Q242 177 237 150M243 220Q267 192 281 160M240 217Q224 191 223 172M242 219Q258 193 265 179M243 220Q251 176 259 143"/></g>
+                <g fill="#a47139" stroke="#8e5e2d" stroke-width=".7"><ellipse cx="203" cy="160" rx="4.8" ry="8" transform="rotate(-35 203 160)"/><ellipse cx="236" cy="149" rx="4.4" ry="7.5" transform="rotate(-12 236 149)"/><ellipse cx="282" cy="159" rx="4.7" ry="8" transform="rotate(36 282 159)"/><ellipse cx="223" cy="171" rx="4.2" ry="6.5" transform="rotate(-20 223 171)"/><ellipse cx="265" cy="178" rx="4.3" ry="6.5" transform="rotate(29 265 178)"/></g>
+                <path d="M256 144Q260 140 264 144" fill="none" stroke="#a9b67b" stroke-width="5" stroke-linecap="round"/>
+              </g>
+            </g>
+            <g class="sparkles" fill="#be718f" aria-hidden="true"><path d="M83 142l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M379 296l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="375" cy="134" r="2.5"/><circle cx="115" cy="300" r="2"/></g>
+          </svg>
+        </div>
+        <p class="dedication">apenas te conozco pero es con cariño para ti <span>Fayolita</span></p>
+        <p class="flower-note">Un lirio rosa y una pequeña sonrisa. Eso espero.</p>
+        <p class="sr-only" role="status" id="surprise-status"></p>
+      </section>
+    </article>
+    <footer>Los detalles pequeños también florecen. <span aria-hidden="true">♡</span></footer>
+  </main>
+</body>
+</html>
