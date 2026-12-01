@@ -1,0 +1,7 @@
+{
+  "name": "una-flor-para-fayolita",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un poema y un lirio rosa animado para Fayolita.",
+  "scripts": { "dev": "node server.mjs" }
+}
